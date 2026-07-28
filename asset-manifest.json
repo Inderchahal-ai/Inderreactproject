@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/inderreactproject/static/css/main.1e3b9881.css",
+    "main.js": "/inderreactproject/static/js/main.cdd677b6.js",
+    "index.html": "/inderreactproject/index.html",
+    "main.1e3b9881.css.map": "/inderreactproject/static/css/main.1e3b9881.css.map",
+    "main.cdd677b6.js.map": "/inderreactproject/static/js/main.cdd677b6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1e3b9881.css",
+    "static/js/main.cdd677b6.js"
+  ]
+}
